@@ -7,6 +7,7 @@ Curated AI agent skills built with the [Anthropic Skill Creator](https://docs.op
 | Skill | Description |
 |-------|-------------|
 | [**humanize-text**](./humanize-text/) | Rewrite AI-generated text to sound naturally human-written. Eliminates AI tells like em dashes, corporate buzzwords, and robotic patterns. |
+| [**mdfind**](./mdfind/) | Search your entire Mac instantly using Spotlight's CLI. No RAG, no indexing setup, works out of the box. |
 
 ## Skill Format
 
